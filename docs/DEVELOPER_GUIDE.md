@@ -459,7 +459,7 @@ rg -n '交易|收益|import urllib|api\.kraken' --glob '*.py'
 - 外部脚本依赖系统 Python，应在设置中增加解释器选择与依赖检测。
 - GitHub 开发者用户名当前固定为 `ShiroNotsuu`。
 - 尚未完成 Developer ID 签名、公证和自动更新。
-- 尚无正式开放源代码许可证。
+- 采用自定义 source-available 许可证 MITNC-1.1，不属于 OSI 开源许可证。
 
 ## 16. 维护约定
 
