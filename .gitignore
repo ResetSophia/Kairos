@@ -1,0 +1,52 @@
+# macOS
+.DS_Store
+
+# Xcode
+DerivedData/
+build/
+*.xcuserstate
+*.xcscmblueprint
+xcuserdata/
+project.xcworkspace/xcuserdata/
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Local release work products
+dist/*.app/
+dist/*.xcarchive/
+dist/*.zip
+dist/SHA256SUMS.txt
+
+# User strategies and local strategy libraries
+# Only the project-authored example below is intentionally tracked.
+*.py
+!examples/
+!examples/mean_reversion.py
+imported-strategies.json
+*strategy*.json
+strategies/
+private-strategies/
+
+# Runtime data, screenshots, and account information
+预览/
+screenshots/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+profile/
+avatars/
+CreatorAvatars/
+
+# Credentials and local environment
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+secrets/
+
